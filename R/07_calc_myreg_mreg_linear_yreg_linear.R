@@ -317,7 +317,7 @@ calc_myreg_mreg_linear_yreg_linear_se <- function(beta0,
         if(is.null(beta3)){
             pd_pnde_beta3 <- rep(0, length(beta3))
         }else{
-            pd_pnde_beta3 <- theta3*c_cond
+            pd_pnde_beta3 <- theta3*a0*c_cond
         }
         if(is.null(theta5)){
             pd_pnde_theta5 <- rep(0, length(theta5))
