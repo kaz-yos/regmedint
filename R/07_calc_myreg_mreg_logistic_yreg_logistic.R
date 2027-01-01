@@ -313,7 +313,7 @@ calc_myreg_mreg_logistic_yreg_logistic_se <- function(beta0,
         if(is.null(theta5)){
             pd_cde_theta5 <- rep(0, length(theta5))
         }else{
-            pd_cde_theta5 <- c_cond
+            pd_cde_theta5 <- (a1 - a0) * c_cond
         }
         Gamma_cde <-
             matrix(c(0,                        # beta0
